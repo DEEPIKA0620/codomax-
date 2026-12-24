@@ -1,0 +1,28 @@
+# Secrets: never commit actual credentials
+.env
+.env.*
+!.env.example
+
+# Python environments, caches and notebook checkpoints
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local experiments, private uploads and vector database files
+uploads/
+private_documents/
+chroma/
+chroma_db/
+elora_vector_db/
+*.sqlite3
+*.pkl
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db

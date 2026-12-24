@@ -39,3 +39,27 @@ All five prompt-generation functions executed successfully.
 
 ## Learning Outcome
 Gained practical understanding of prompt engineering, structured outputs, AI-assisted programming, and reusable prompt design.
+
+## Module 4: RAG, Embeddings & Vector Databases
+
+### Elora V2 — Multi-Model AI & Knowledge Assistant
+
+An AI chatbot enhanced with Retrieval-Augmented
+Generation (RAG), semantic search, vector databases
+and automatic multi-model fallback.
+
+**Key Features:**
+- PDF, DOCX and TXT document processing
+- Sentence Transformer embeddings
+- ChromaDB vector database
+- Automatic document-based question answering
+- Expandable source citations
+- OpenRouter and Groq API integration
+- Session-isolated document management
+- Conversation-specific attachments
+- Modern Luxe chatbot interface
+
+**Technology Stack:** Python, Gradio, ChromaDB,
+Sentence Transformers, OpenRouter and Groq.
+
+[View Module 4 Project](./mod%204/README.md)
